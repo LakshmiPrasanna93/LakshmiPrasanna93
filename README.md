@@ -15,7 +15,7 @@
 | Month | Prototype | Problem | Status |
 |---|---|---|---|
 | Nov 2026 | [**Foldline**](https://github.com/LakshmiPrasanna93/foldline) · [Try it ▶](https://lakshmiprasanna93.github.io/foldline/prototype/) | Newsletter overload → a 15-minute, source-linked briefing | 17/17 test cases pass · pilot designed |
-| In progress | [**pm-claude-skills**](https://github.com/LakshmiPrasanna93/pm-claude-skills) | Claude skills that automate everyday PM workflows | Building |
+| In progress | [**pm-claude-skills**](https://github.com/LakshmiPrasanna93/pm-claude-skills) | Reusable skills that automate everyday PM workflows | Building |
 
 Prototypes run on fictional data and are not production systems. Each one ships with a PRD, test cases and an eval plan.
 
