@@ -23,4 +23,4 @@ Prototypes run on fictional data and are not production systems. Each one ships 
 [**pm-playbook**](https://github.com/LakshmiPrasanna93/pm-playbook): the PRD template, prioritization framework and AI launch checklist behind both tracks.
 
 #### 📫 Reach me
-[Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com)
+[Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
