@@ -14,12 +14,13 @@
 #### 🧪 Prototype lab (one AI agent idea a month)
 | Month | Prototype | Problem | Status |
 |---|---|---|---|
+| Dec 2026 | [**UX Teardown**](https://lakshmiprasanna93.github.io/#ux-teardown) | Opinion-led UX reviews → evidence-based, severity-ranked teardowns of any feature, checked for accuracy before sharing | Agent skill · 9 design principles |
 | Dec 2026 | [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/#ai-run-calculator) | AI feature cost guesswork → 12-month cost of an API vs self-hosting, with a worst-case ceiling | 14/14 tests pass |
 | Dec 2026 | [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/#signal-desk) | Scattered customer requests → grouped, owned, tracked asks with a quarter view | 23/23 tests pass · 97% routed correctly |
 | Nov 2026 | [**Foldline**](https://github.com/LakshmiPrasanna93/foldline) · [Try it ▶](https://lakshmiprasanna93.github.io/foldline/prototype/) | Newsletter overload → a 15-minute, source-linked briefing | 17/17 test cases pass · pilot designed |
 | In progress | [**pm-claude-skills**](https://github.com/LakshmiPrasanna93/pm-claude-skills) | Reusable skills that automate everyday PM workflows | Building |
 
-Prototypes run on fictional data and are not production systems. Each one ships with a PRD, test cases and an eval plan.
+Prototypes run on fictional data and are not production systems. Each prototype ships with a PRD, test cases and an eval plan.
 
 #### 🧰 Method
 [**pm-playbook**](https://github.com/LakshmiPrasanna93/pm-playbook): the PRD template, prioritization framework and AI launch checklist behind both tracks.
