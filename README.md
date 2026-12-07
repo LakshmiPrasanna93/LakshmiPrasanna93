@@ -9,7 +9,7 @@
 |---|---|---|
 | [**Enterprise AI assistant, scoping to GA**](https://lakshmiprasanna93.github.io/#case-ai-assistant) | 200+ case eval suite with P0 go/no-go gates; single-agent v1 by design | GA across 60 top-tier accounts |
 | [**Cutting agent token cost**](https://lakshmiprasanna93.github.io/#case-token-cost) | Rewrote sub-agent instructions: rule IDs, gold examples, ID-based handoffs | 40–45% fewer input tokens, eval scores held |
-| [**Audit logs, zero to GA**](https://lakshmiprasanna93.github.io/#case-audit-logs) | Discovery, field-level diffs, tiered retention, pricing drivers | PRD to GA in 6 months |
+| [**Audit logs, zero to GA**](https://lakshmiprasanna93.github.io/#case-audit-logs) | Discovery, field-level diffs, tiered retention, pricing drivers | GA: change history for users, vehicles and devices |
 
 #### 🧪 Prototype lab (one AI agent idea a month)
 | Month | Prototype | Problem | Status |
