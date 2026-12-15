@@ -20,5 +20,10 @@
 
 Foldline, Signal Desk and AI Run Calculator are prototypes on fictional data, each with a PRD and runnable tests. They use rules and formulas today, not live LLMs.
 
+#### 🧩 Small builds, one a day
+| Month | Build | Problem | Status |
+|---|---|---|---|
+| Dec 2026 | [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | PRDs full of "seamless" and "TBD" → vague words, untested assumptions and missing sections, marked as you type | 11/11 tests pass |
+
 #### 📫 Reach me
 [Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
