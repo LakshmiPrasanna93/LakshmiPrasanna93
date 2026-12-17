@@ -5,7 +5,7 @@
 #### ⭐ Featured build: Foldline
 **An AI agent that turns newsletter overload into a 15-minute, source-linked briefing.** [Try the demo ▶](https://lakshmiprasanna93.github.io/foldline/prototype/) · [Case study](https://github.com/LakshmiPrasanna93/foldline) · [Evals](https://github.com/LakshmiPrasanna93/foldline/tree/main/eval)
 
-- **Result:** the LLM passed 16 of 16 gates on unseen fictional newsletters; keyword rules passed 7
+- **Result (run 3):** 13 of 14 model gates on unseen fictional newsletters; keyword rules passed 4 of 13. It failed on headlines that misstate their source
 - **What I learned:** every gate passed while the card limit hid 7 of 17 relevant stories, so I changed the product and the metric
 - **Decision:** no-go for launch. It caught 40 of 40 unseen attacks but wrongly flagged 4 of 28 safe emails. User discovery is next
 
