@@ -27,5 +27,10 @@
 
 Foldline, Signal Desk and AI Run Calculator are prototypes on fictional data, each with a PRD and runnable tests. The live demos use rules and formulas; Foldline also has a separate LLM pilot, scored on fictional emails.
 
+#### 🧩 Small builds, one a day
+| Month | Build | Problem | Status |
+|---|---|---|---|
+| Dec 2026 | [**Style Compass**](https://github.com/LakshmiPrasanna93/style-compass) · [Try it ▶](https://lakshmiprasanna93.github.io/style-compass/) | A full wardrobe and nothing to wear → a palette, a capsule wardrobe and a "should I buy this?" check | 10/10 tests pass |
+
 #### 📫 Reach me
 [Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
