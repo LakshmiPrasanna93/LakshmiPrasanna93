@@ -34,7 +34,7 @@ I ship AI agents and enterprise admin platforms at work, and prototype new ones 
 |---|---|---|
 | [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Admins with no record of who changed what, or when | Shipped to GA: field-level change history with tiered retention |
 | [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | Customer requests scattered across channels, with no owner | Grouped, owned, tracked asks with a quarter view; 97% routed correctly on synthetic data |
-| [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague PRDs that cause rework after engineering starts | Unclear words, untested assumptions and missing sections, marked as you type |
+| [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague PRDs that cause rework after engineering starts | Unclear words, untested assumptions and missing sections, marked as you type · [benchmarked vs a general-purpose model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): 93% vs 88% on wording problems, 0% vs 83% on substance |
 | [**PM Workbench**](https://github.com/LakshmiPrasanna93/pm-workbench) | Hours lost to repeatable PM work (PRDs, agent-instruction versioning) | Reusable PM skills, 2 of 5 shipped |
 
 <sub>Prototypes run on fictional data, each with a PRD and runnable tests. Work case studies are anonymized.</sub>
