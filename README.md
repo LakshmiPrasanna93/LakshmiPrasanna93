@@ -31,6 +31,7 @@ Foldline, Signal Desk and AI Run Calculator are prototypes on fictional data, ea
 | Month | Build | Problem | Status |
 |---|---|---|---|
 | Dec 2026 | [**Style Compass**](https://github.com/LakshmiPrasanna93/style-compass) · [Try it ▶](https://lakshmiprasanna93.github.io/style-compass/) | A full wardrobe and nothing to wear → a palette, a capsule wardrobe and a "should I buy this?" check | 10/10 tests pass |
+| Dec 2026 | [**Prompt Diff**](https://github.com/LakshmiPrasanna93/prompt-diff) · [Try it ▶](https://lakshmiprasanna93.github.io/prompt-diff/) | Prompt edits that quietly drop a rule → a rule-by-rule comparison of what was lost, softened or flipped | 11/11 tests pass |
 
 #### 📫 Reach me
 [Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
