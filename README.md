@@ -23,7 +23,7 @@ I ship AI agents and enterprise admin platforms at work, and prototype new ones 
 
 | Project | The problem | Result |
 |---|---|---|
-| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Every step of a multi-step AI agent re-sent long instructions, so each answer cost more than it needed to | 40–45% fewer input tokens per sub-agent with eval scores held (pre-release) |
+| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | 40–45% fewer input tokens per sub-agent with eval scores held (pre-release) |
 | [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Teams choose between paying per use for an AI model and running their own without knowing the yearly cost of either | 12-month cost of each setup, with conservative, expected and worst-case scenarios |
 
 #### 🏢 3. Enterprise product workflows
