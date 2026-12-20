@@ -7,35 +7,35 @@ I ship AI agents and enterprise admin platforms at work, and prototype new ones 
 ---
 
 #### 🛡️ 1. AI reliability and governance
-**The problem:** AI features look great in a demo, then fail customers in ways nobody tested. Teams can't say whether a model change made things better or worse.
-**What I do:** turn "it seems fine" into pass/fail gates that decide launch, before customers see the failures.
+**The problem:** AI features can look great in a demo and still fail customers in ways nobody tested. Teams often can't tell whether a change made the AI better or worse.
+**What I do:** set clear pass/fail checks that decide whether an AI feature is ready to release, so problems are caught before customers see them.
 
-| Proof | Business problem solved | Result |
+| Project | The problem | Result |
 |---|---|---|
-| [**Enterprise AI assistant**](https://lakshmiprasanna93.github.io/#case-ai-assistant) · work | No objective bar for shipping an AI assistant to top-tier accounts | 200+ case eval suite with P0 go/no-go gates; GA, available to 60 eligible top-tier accounts |
-| [**Foldline**](https://github.com/LakshmiPrasanna93/foldline) · [Try it ▶](https://lakshmiprasanna93.github.io/foldline/prototype/) · [Evals](https://github.com/LakshmiPrasanna93/foldline/tree/main/eval) | Newsletter overload → a 15-minute, source-linked briefing, judged by evals rather than vibes | 14 of 14 model gates; caught 40 of 40 unseen attacks. Called no-go after 4 of 28 safe emails were wrongly flagged |
-| [**Golden Set Gaps**](https://github.com/LakshmiPrasanna93/golden-set-gaps) · [Try it ▶](https://lakshmiprasanna93.github.io/golden-set-gaps/) | High eval scores that hide untested risks | A coverage grid, plus the ten cases to write next |
-| [**Prompt Diff**](https://github.com/LakshmiPrasanna93/prompt-diff) · [Try it ▶](https://lakshmiprasanna93.github.io/prompt-diff/) | Prompt edits that quietly drop a rule and break behaviour in production | Rule-by-rule comparison of what was lost, softened or flipped |
+| [**Enterprise AI assistant**](https://lakshmiprasanna93.github.io/#case-ai-assistant) · work | Before the AI assistant could be released to top-tier customers, there was no agreed quality bar for deciding it was ready | I set that bar: a 200+ case test suite with must-pass go/no-go checks. The assistant passed and was released to customers (GA), available to 60 eligible top-tier accounts |
+| [**Foldline**](https://github.com/LakshmiPrasanna93/foldline) · [Try it ▶](https://lakshmiprasanna93.github.io/foldline/prototype/) · [Evals](https://github.com/LakshmiPrasanna93/foldline/tree/main/eval) | People get more newsletters than they can read. An AI summary only helps if it doesn't miss stories or make things up | Prototype that turns a day of newsletters into a 15-minute briefing with a link to every source. It passed 14 of 14 quality checks and caught 40 of 40 attack emails it had never seen. I decided not to launch yet because it wrongly flagged 4 of 28 safe emails |
+| [**Golden Set Gaps**](https://github.com/LakshmiPrasanna93/golden-set-gaps) · [Try it ▶](https://lakshmiprasanna93.github.io/golden-set-gaps/) | An AI test set can score well while skipping risky situations, and nobody can see what it doesn't test | Tool that maps which situations a test set covers, shows the gaps, and suggests the ten test cases to write next |
+| [**Prompt Diff**](https://github.com/LakshmiPrasanna93/prompt-diff) · [Try it ▶](https://lakshmiprasanna93.github.io/prompt-diff/) | A small edit to an AI's instructions can quietly remove a rule, and customers notice before the team does | Tool that compares two versions of an AI's instructions rule by rule and flags any rule that was removed, weakened or reversed |
 
 #### 💰 2. AI economics and business value
-**The problem:** AI costs are guessed at launch and discovered on the invoice. Leaders can't tell whether a feature will pay for itself.
-**What I do:** make cost a product decision, with a forecast and a worst case, before the build starts.
+**The problem:** AI running costs are often guessed at launch and only discovered when the bill arrives, so leaders can't tell whether a feature will pay for itself.
+**What I do:** treat cost as a product decision, with a forecast and a worst case, and cut it where quality allows.
 
-| Proof | Business problem solved | Result |
+| Project | The problem | Result |
 |---|---|---|
-| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | High input-token cost on every sub-agent call | 40–45% fewer input tokens per sub-agent with eval scores held (pre-release) |
-| [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | API vs self-hosting decided on gut feel | 12-month cost of each setup, with conservative, expected and worst-case scenarios |
+| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | I rewrote the helper agents' instructions. Each one now reads 40–45% less text, with no drop in quality scores (measured before release) |
+| [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Teams choose between paying per use for an AI model and running their own without knowing the yearly cost of either | Calculator that shows the 12-month cost of each option side by side, with conservative, expected and worst-case estimates |
 
 #### 🏢 3. Enterprise product workflows
-**The problem:** enterprise teams lose time and customer trust in the work around the product: who changed what, which requests matter, and whether a spec is ready to build.
-**What I do:** design the admin, compliance and planning workflows that make a B2B product trustworthy to run at scale.
+**The problem:** business software customers and the teams building it lose time and trust over basic questions: who changed what, which customer requests matter, and whether a spec is ready to build.
+**What I do:** design the admin, compliance and planning workflows that make business software dependable at scale.
 
-| Proof | Business problem solved | Result |
+| Project | The problem | Result |
 |---|---|---|
-| [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Admins with no record of who changed what, or when | Shipped to GA: field-level change history with tiered retention |
-| [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | Customer requests scattered across channels, with no owner | Grouped, owned, tracked asks with a quarter view; 97% routed correctly on synthetic data |
-| [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague PRDs that cause rework after engineering starts | Unclear words, untested assumptions and missing sections, marked as you type · [benchmarked vs a general-purpose model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): 93% vs 88% on wording problems, 0% vs 83% on substance |
-| [**PM Workbench**](https://github.com/LakshmiPrasanna93/pm-workbench) | Hours lost to repeatable PM work (PRDs, agent-instruction versioning) | Reusable PM skills, 2 of 5 shipped |
+| [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Customer admins couldn't see who changed a setting or when, so mistakes were hard to trace and compliance was hard to prove | Released to customers (GA). Admins can now see a field-by-field history of every change, with tiered retention |
+| [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | Customer requests arrive through many channels, so the same ask gets lost, repeated or left without an owner | Prototype that groups similar requests, gives each one an owner and tracks it in a quarterly view. On sample data it sent 97% of requests to the right owner |
+| [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague product specs leave engineers guessing, and the gaps show up only after building has started | Tool that highlights unclear words, untested assumptions and missing sections as you type. [Tested against a general-purpose AI model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): it catches more wording problems (93% vs 88%) but none of the deeper content problems the model finds (0% vs 83%) |
+| [**PM Workbench**](https://github.com/LakshmiPrasanna93/pm-workbench) | Product managers redo the same routine work, like writing specs and tracking changes to AI instructions, by hand every time | Set of reusable skills that automate this work. 2 of 5 skills are built so far |
 
 <sub>Prototypes run on fictional data, each with a PRD and runnable tests. Work case studies are anonymized.</sub>
 
