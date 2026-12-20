@@ -1,8 +1,10 @@
 ### Hi, I'm Lakshmi Prasanna 👋
 
-**Senior PM for enterprise AI: I make AI features trustworthy, affordable and useful inside real B2B workflows** · Bengaluru, India
+I'm a Senior Product Manager specialising in enterprise AI agents, AI reliability and B2B SaaS platforms. · Bengaluru, India
 
-I ship AI agents and enterprise admin platforms at work, and prototype new ones on my own. My work sits in three areas.
+I've taken an enterprise AI assistant from scoping to GA across 60 eligible customer accounts, enabled self-service capabilities for 5,300+ companies, and driven a 25–27% year-over-year reduction in targeted support tickets.
+
+My focus is making AI products reliable, commercially viable and useful within real enterprise workflows.
 
 ---
 
@@ -23,7 +25,7 @@ I ship AI agents and enterprise admin platforms at work, and prototype new ones 
 
 | Project | The problem | Result |
 |---|---|---|
-| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | I rewrote the helper agents' instructions. Each one now reads 40–45% less text, with no drop in quality scores (measured before release) |
+| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | I rewrote the helper agents' instructions. Reduced input-token consumption per sub-agent by 40–45% in pre-release evaluations, with no drop in quality scores |
 | [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Teams choose between paying per use for an AI model and running their own without knowing the yearly cost of either | Calculator that shows the 12-month cost of each option side by side, with conservative, expected and worst-case estimates |
 
 #### 🏢 3. Enterprise product workflows
@@ -33,7 +35,7 @@ I ship AI agents and enterprise admin platforms at work, and prototype new ones 
 | Project | The problem | Result |
 |---|---|---|
 | [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Customer admins couldn't see who changed a setting or when, so mistakes were hard to trace and compliance was hard to prove | Released to customers (GA). Admins can now see a field-by-field history of every change, with tiered retention |
-| [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | Customer requests arrive through many channels, so the same ask gets lost, repeated or left without an owner | Prototype that groups similar requests, gives each one an owner and tracks it in a quarterly view. On sample data it sent 97% of requests to the right owner |
+| [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | B2B SaaS product teams get customer feedback from many places, so recurring requests are missed, ownership is unclear and delivery commitments go untracked | Prototype that consolidates fragmented customer feedback, identifies recurring requests, assigns ownership and tracks delivery commitments. It processed 300 synthetic requests from 40 fictional companies into 33 groups, achieving 97% group-level classification accuracy. It also exposed why confidence scores alone cannot replace human oversight |
 | [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague product specs leave engineers guessing, and the gaps show up only after building has started | Tool that highlights unclear words, untested assumptions and missing sections as you type. [Tested against a general-purpose AI model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): it catches more wording problems (93% vs 88%) but none of the deeper content problems the model finds (0% vs 83%) |
 | [**PM Workbench**](https://github.com/LakshmiPrasanna93/pm-workbench) | Product managers redo the same routine work, like writing specs and tracking changes to AI instructions, by hand every time | Set of reusable skills that automate this work. 2 of 5 skills are built so far |
 
@@ -41,7 +43,7 @@ I ship AI agents and enterprise admin platforms at work, and prototype new ones 
 
 ---
 
-#### 🧩 Small builds, one a day
+#### 🧩 Product experiments
 Everyday problems, solved small. Also see [**UX Teardown**](https://lakshmiprasanna93.github.io/ux-teardown/), an agent skill for evidence-based UX reviews.
 
 | Month | Build | Problem | Status |
