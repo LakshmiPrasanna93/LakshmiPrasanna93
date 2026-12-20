@@ -1,8 +1,10 @@
 ### Hi, I'm Lakshmi Prasanna 👋
 
-**Senior PM for enterprise AI: I make AI features trustworthy, affordable and useful inside real B2B workflows** · Bengaluru, India
+I'm a Senior Product Manager specialising in enterprise AI agents, AI reliability and B2B SaaS platforms. · Bengaluru, India
 
-I ship AI agents and enterprise admin platforms at work, and prototype new ones on my own. My work sits in three areas.
+I've taken an enterprise AI assistant from scoping to GA across 60 eligible customer accounts, enabled self-service capabilities for 5,300+ companies, and driven a 25–27% year-over-year reduction in targeted support tickets.
+
+My focus is making AI products reliable, commercially viable and useful within real enterprise workflows.
 
 ---
 
