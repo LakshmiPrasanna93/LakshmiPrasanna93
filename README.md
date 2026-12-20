@@ -25,7 +25,7 @@ My focus is making AI products reliable, commercially viable and useful within r
 
 | Project | The problem | Result |
 |---|---|---|
-| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | I rewrote the helper agents' instructions. Each one now reads 40–45% less text, with no drop in quality scores (measured before release) |
+| [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | I rewrote the helper agents' instructions. Reduced input-token consumption per sub-agent by 40–45% in pre-release evaluations, with no drop in quality scores |
 | [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Teams choose between paying per use for an AI model and running their own without knowing the yearly cost of either | Calculator that shows the 12-month cost of each option side by side, with conservative, expected and worst-case estimates |
 
 #### 🏢 3. Enterprise product workflows
@@ -43,7 +43,7 @@ My focus is making AI products reliable, commercially viable and useful within r
 
 ---
 
-#### 🧩 Small builds, one a day
+#### 🧩 Product experiments
 Everyday problems, solved small. Also see [**UX Teardown**](https://lakshmiprasanna93.github.io/ux-teardown/), an agent skill for evidence-based UX reviews.
 
 | Month | Build | Problem | Status |
