@@ -26,7 +26,7 @@ My focus is making AI products reliable, commercially viable and useful within r
 | Project | The problem | Result |
 |---|---|---|
 | [**Cutting agent input tokens**](https://lakshmiprasanna93.github.io/#case-token-cost) · work | Each helper agent inside a larger AI agent read far more text than it needed, and AI cost grows with every word read | I rewrote the helper agents' instructions. Reduced input-token consumption per sub-agent by 40–45% in pre-release evaluations, with no drop in quality scores |
-| [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Teams choose between paying per use for an AI model and running their own without knowing the yearly cost of either | Calculator that shows the 12-month cost of each option side by side, with conservative, expected and worst-case estimates |
+| [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Product, engineering and finance teams need to know whether an AI feature is financially viable before launch, but the yearly cost of hosted APIs vs self-hosting is hard to compare | Calculator that helps teams assess the financial viability of AI features before launch. It compares hosted model APIs and self-hosted infrastructure against the same workload, accounting for adoption growth, token consumption, infrastructure costs and usage ceilings over 12 months |
 
 #### 🏢 3. Enterprise product workflows
 **The problem:** business software customers and the teams building it lose time and trust over basic questions: who changed what, which customer requests matter, and whether a spec is ready to build.
