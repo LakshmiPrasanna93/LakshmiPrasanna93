@@ -37,23 +37,14 @@ My focus is making AI products reliable, commercially viable and useful within r
 | [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Customer admins couldn't see who changed a setting or when, so mistakes were hard to trace and compliance was hard to prove | Released to customers (GA). Admins can now see a field-by-field history of every change, with tiered retention |
 | [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | B2B SaaS product teams get customer feedback from many places, so recurring requests are missed, ownership is unclear and delivery commitments go untracked | Prototype that consolidates fragmented customer feedback, identifies recurring requests, assigns ownership and tracks delivery commitments. It processed 300 synthetic requests from 40 fictional companies into 33 groups, achieving 97% group-level classification accuracy. It also exposed why confidence scores alone cannot replace human oversight |
 | [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague product specs leave engineers guessing, and the gaps show up only after building has started | Tool that highlights unclear words, untested assumptions and missing sections as you type. [Tested against a general-purpose AI model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): it catches more wording problems (93% vs 88%) but none of the deeper content problems the model finds (0% vs 83%) |
-| [**PM Workbench**](https://github.com/LakshmiPrasanna93/pm-workbench) | Product managers redo the same routine work, like writing specs and tracking changes to AI instructions, by hand every time | Set of reusable skills that automate this work. 2 of 5 skills are built so far |
 
 <sub>Prototypes run on fictional data, each with a PRD and runnable tests. Work case studies are anonymized.</sub>
 
 ---
 
-#### 🧩 Product experiments
-Everyday problems, solved small. Also see [**UX Teardown**](https://lakshmiprasanna93.github.io/ux-teardown/), an agent skill for evidence-based UX reviews.
+**Also built:** [Handoff Point](https://github.com/LakshmiPrasanna93/handoff-point), which finds when an AI agent should hand over to a person · [PM Workbench](https://github.com/LakshmiPrasanna93/pm-workbench), reusable agent skills for PM work, 2 of 5 built · [UX Teardown](https://lakshmiprasanna93.github.io/ux-teardown/), an agent skill for evidence-based UX reviews
 
-| Month | Build | Problem | Status |
-|---|---|---|---|
-| Dec 2026 | [**Style Compass**](https://github.com/LakshmiPrasanna93/style-compass) · [Try it ▶](https://lakshmiprasanna93.github.io/style-compass/) | A full wardrobe and nothing to wear → a palette, a capsule wardrobe and a "should I buy this?" check | 10/10 tests pass |
-| Dec 2026 | [**Trip Packer**](https://github.com/LakshmiPrasanna93/trip-packer) · [Try it ▶](https://lakshmiprasanna93.github.io/trip-packer/) | Overweight bags → a packing list that fits the trip, the weather and the weight limit | 11/11 tests pass |
-| Dec 2026 | [**Fridge Roulette**](https://github.com/LakshmiPrasanna93/fridge-roulette) · [Try it ▶](https://lakshmiprasanna93.github.io/fridge-roulette/) | "What's for dinner?" → one vegetarian dish you can cook with what you already have | 10/10 tests pass |
-| Dec 2026 | [**Handoff Point**](https://github.com/LakshmiPrasanna93/handoff-point) · [Try it ▶](https://lakshmiprasanna93.github.io/handoff-point/) | Guessing when an AI agent should hand over → the cheapest confidence level, from the cost of being wrong | 10/10 tests pass |
-| Dec 2026 | [**Small Print**](https://github.com/LakshmiPrasanna93/small-print) · [Try it ▶](https://lakshmiprasanna93.github.io/small-print/) | Contracts nobody reads → the costly clauses made big, each with a question to ask before signing | 44/44 tests pass |
-| Dec 2026 | [**Story Bank**](https://github.com/LakshmiPrasanna93/story-bank) · [Try it ▶](https://lakshmiprasanna93.github.io/story-bank/) | Blank moments in interviews → your stories checked, and matched to the questions they answer | 11/11 tests pass |
+**Everyday tools:** [Fridge Roulette](https://github.com/LakshmiPrasanna93/fridge-roulette), which picks tonight's dinner or plans the week from what's in your kitchen · [Style Compass](https://github.com/LakshmiPrasanna93/style-compass), which builds a wardrobe you'll wear and packs it for a trip · [Small Print](https://github.com/LakshmiPrasanna93/small-print), which makes the costly clauses in a contract easy to spot · [Story Bank](https://github.com/LakshmiPrasanna93/story-bank), which matches your work stories to interview questions
 
 #### 📫 Reach me
 [Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
