@@ -52,7 +52,7 @@ Everyday problems, solved small. Also see [**UX Teardown**](https://lakshmiprasa
 | Dec 2026 | [**Trip Packer**](https://github.com/LakshmiPrasanna93/trip-packer) · [Try it ▶](https://lakshmiprasanna93.github.io/trip-packer/) | Overweight bags → a packing list that fits the trip, the weather and the weight limit | 11/11 tests pass |
 | Dec 2026 | [**Fridge Roulette**](https://github.com/LakshmiPrasanna93/fridge-roulette) · [Try it ▶](https://lakshmiprasanna93.github.io/fridge-roulette/) | "What's for dinner?" → one vegetarian dish you can cook with what you already have | 10/10 tests pass |
 | Dec 2026 | [**Handoff Point**](https://github.com/LakshmiPrasanna93/handoff-point) · [Try it ▶](https://lakshmiprasanna93.github.io/handoff-point/) | Guessing when an AI agent should hand over → the cheapest confidence level, from the cost of being wrong | 10/10 tests pass |
-| Dec 2026 | [**Small Print**](https://github.com/LakshmiPrasanna93/small-print) · [Try it ▶](https://lakshmiprasanna93.github.io/small-print/) | Contracts nobody reads → the costly clauses made big, each with a question to ask before signing | 10/10 tests pass |
+| Dec 2026 | [**Small Print**](https://github.com/LakshmiPrasanna93/small-print) · [Try it ▶](https://lakshmiprasanna93.github.io/small-print/) | Contracts nobody reads → the costly clauses made big, each with a question to ask before signing | 44/44 tests pass |
 | Dec 2026 | [**Story Bank**](https://github.com/LakshmiPrasanna93/story-bank) · [Try it ▶](https://lakshmiprasanna93.github.io/story-bank/) | Blank moments in interviews → your stories checked, and matched to the questions they answer | 11/11 tests pass |
 
 #### 📫 Reach me
