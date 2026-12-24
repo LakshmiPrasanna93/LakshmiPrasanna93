@@ -38,7 +38,11 @@ My focus is making AI products reliable, commercially viable and useful within r
 | [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | B2B SaaS product teams get customer feedback from many places, so recurring requests are missed, ownership is unclear and delivery commitments go untracked | Prototype that consolidates fragmented customer feedback, identifies recurring requests, assigns ownership and tracks delivery commitments. It processed 300 synthetic requests from 40 fictional companies into 33 groups, achieving 97% group-level classification accuracy. It also exposed why confidence scores alone cannot replace human oversight |
 | [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague product specs leave engineers guessing, and the gaps show up only after building has started | Tool that highlights unclear words, untested assumptions and missing sections as you type. [Tested against a general-purpose AI model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): it catches more wording problems (93% vs 88%) but none of the deeper content problems the model finds (0% vs 83%) |
 
-<sub>Prototypes run on fictional data, each with a PRD and runnable tests. Work case studies are anonymized.</sub>
+**Where AI is used**
+- **AI-powered products:** the enterprise AI assistant and the agents in the token case study are LLM-based work projects. Foldline's [offline pilot](https://github.com/LakshmiPrasanna93/foldline/tree/main/eval) calls an LLM, but its demo runs on rules. Signal Desk has an optional LLM path that hasn't been scored.
+- **Tools for managing AI, with no LLM inside:** AI Run Calculator, Golden Set Gaps and Prompt Diff use rules and formulas. So does PRD Lint, a tool for product specs.
+
+<sub>The six prototypes run on fictional or sample data, and each has runnable tests. PRDs: [Foldline](https://github.com/LakshmiPrasanna93/foldline/blob/main/docs/PRD.md), [Signal Desk](https://github.com/LakshmiPrasanna93/signal-desk/blob/main/docs/PRD.md) and [AI Run Calculator](https://github.com/LakshmiPrasanna93/ai-run-calculator/blob/main/docs/PRD.md). Work case studies are anonymized.</sub>
 
 ---
 
