@@ -33,7 +33,7 @@ My focus is making AI products reliable, commercially viable and useful within r
 
 | Project | The problem | Result |
 |---|---|---|
-| [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Customer admins couldn't see who changed a setting or when, so mistakes were hard to trace and compliance was hard to prove | Released to customers (GA). Admins can now see a field-by-field change history for users, vehicles and devices |
+| [**Audit logs**](https://lakshmiprasanna93.github.io/#case-audit-logs) · work | Customer admins couldn't see who changed a setting or when, so mistakes were hard to trace and compliance was hard to prove | Released to customers (GA). Admins can now see the change history for users, vehicles and devices |
 | [**Signal Desk**](https://github.com/LakshmiPrasanna93/signal-desk) · [Try it ▶](https://lakshmiprasanna93.github.io/signal-desk/) | B2B SaaS product teams get customer feedback from many places, so recurring requests are missed, ownership is unclear and delivery commitments go untracked | Prototype that consolidates fragmented customer feedback, identifies recurring requests, assigns ownership and tracks delivery commitments. It processed 300 synthetic requests from 40 fictional companies into 33 groups, achieving 97% group-level classification accuracy. It also exposed why confidence scores alone cannot replace human oversight |
 | [**PRD Lint**](https://github.com/LakshmiPrasanna93/prd-lint) · [Try it ▶](https://lakshmiprasanna93.github.io/prd-lint/) | Vague product specs leave engineers guessing, and the gaps show up only after building has started | Tool that highlights unclear words, untested assumptions and missing sections as you type. [Tested against a general-purpose AI model](https://github.com/LakshmiPrasanna93/prd-lint/blob/main/BENCHMARK.md): it catches more wording problems (93% vs 88%) but none of the deeper content problems the model finds (0% vs 83%) |
 
@@ -41,7 +41,7 @@ My focus is making AI products reliable, commercially viable and useful within r
 - **AI-powered products:** the enterprise AI assistant is an LLM-based work project. Foldline runs a local LLM (Qwen3 4B) on my own Gmail, and its [offline evals](https://github.com/LakshmiPrasanna93/foldline/tree/main/eval) test a cloud LLM. Its public demo runs on rules. Signal Desk has an optional LLM path that hasn't been scored.
 - **Tools for managing AI, with no LLM inside:** AI Run Calculator, Golden Set Gaps and Prompt Diff use rules and formulas. So does PRD Lint, a tool for product specs.
 
-<sub>The six public demos run on fictional or sample data, and each has runnable tests. Foldline's Gmail pilot is private, and its code isn't published. PRDs: [Foldline](https://github.com/LakshmiPrasanna93/foldline/blob/main/docs/PRD.md), [Signal Desk](https://github.com/LakshmiPrasanna93/signal-desk/blob/main/docs/PRD.md) and [AI Run Calculator](https://github.com/LakshmiPrasanna93/ai-run-calculator/blob/main/docs/PRD.md). Work case studies are anonymized.</sub>
+<sub>The public demos run on fictional or sample data, and each has runnable tests. Foldline's Gmail pilot is private, and its code isn't published. PRDs: [Foldline](https://github.com/LakshmiPrasanna93/foldline/blob/main/docs/PRD.md), [Signal Desk](https://github.com/LakshmiPrasanna93/signal-desk/blob/main/docs/PRD.md) and [AI Run Calculator](https://github.com/LakshmiPrasanna93/ai-run-calculator/blob/main/docs/PRD.md). Work case studies are anonymized.</sub>
 
 ---
 
