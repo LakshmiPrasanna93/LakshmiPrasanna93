@@ -25,6 +25,7 @@ My focus is making AI products reliable, commercially viable and useful within r
 
 | Project | The problem | Result |
 |---|---|---|
+| [**AI Fit Check**](https://github.com/LakshmiPrasanna93/ai-fit-check) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-fit-check/) | Teams often start from "let's add AI" without asking whether a simpler fix would do | Tool that recommends the simplest option that does the job, from no AI to a full agent, and names what is blocking a higher one |
 | [**AI Run Calculator**](https://github.com/LakshmiPrasanna93/ai-run-calculator) · [Try it ▶](https://lakshmiprasanna93.github.io/ai-run-calculator/) | Product, engineering and finance teams need to know whether an AI feature is financially viable before launch, but the yearly cost of hosted APIs vs self-hosting is hard to compare, and cost alone doesn't say whether it pays back | Calculator that helps teams assess the financial viability of AI features before launch. It compares hosted model APIs and self-hosted infrastructure against the same workload, accounting for adoption growth, token consumption, infrastructure costs and usage ceilings over 12 months. A business case sets that cost against employee hours saved: in the sample, a 5,000-person rollout shows an estimated 243% productivity-value ROI in year 1 (time freed up, not cash savings), pays back in month 4 and breaks even at 13% adoption |
 
 #### 🏢 3. Enterprise product workflows
