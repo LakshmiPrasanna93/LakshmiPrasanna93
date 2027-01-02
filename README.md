@@ -53,4 +53,4 @@ My focus is making AI products reliable, commercially viable and useful within r
 **[Small Print](https://github.com/LakshmiPrasanna93/small-print)** ([Try it ▶](https://lakshmiprasanna93.github.io/small-print/)): a privacy-first contract review prototype exploring the limits of rule-based risk detection. Three held-out evaluations exposed reliability gaps; detection improved from 3/10 to 7/10 on the same second-round dataset, but the release criteria were not met. [See the evaluation results](https://github.com/LakshmiPrasanna93/small-print#evaluation-on-unseen-clauses)
 
 #### 📫 Reach me
-[Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna-33449879/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
+[Portfolio](https://lakshmiprasanna93.github.io) · [Resume (PDF)](https://lakshmiprasanna93.github.io/Lakshmi_Prasanna_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lakshmiprasanna-in/) · [Email](mailto:lakshmi.dsce@gmail.com) · **Open to AI PM roles**
